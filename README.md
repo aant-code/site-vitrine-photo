@@ -8,6 +8,8 @@
 ![Style](https://img.shields.io/badge/Style-Sass-CC6699?logo=sass&logoColor=white)
 ![Routing](https://img.shields.io/badge/Routing-React%20Router-CA4245?logo=reactrouter&logoColor=white)
 
+🌍 **Site en ligne :** [www.dnalepa.com](https://www.dnalepa.com/)
+
 ## Objectifs et besoins du projet
 
 Ce projet correspond à la création d'un site vitrine sur-mesure pour une **photographe professionnelle**. L'objectif principal est de concevoir une **Single Page Application (SPA)** moderne, fluide et performante pour mettre en valeur ses travaux photographiques et ses galeries d'images. 
